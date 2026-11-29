@@ -50,6 +50,8 @@ npx playwright show-report
 ## Evidências
 
 ![QA-001 e QA-002 aprovados](tests/playwright/evidencias/QA-001-QA-002-testes-aprovados.png)
+![QA-003 - Consulta de pedido faturado via API](tests/playwright/evidencias/QA-003-consulta-api.png)
+![QA-004 - Envio de dados para faturamento via API](tests/playwright/evidencias/QA-004-faturamento-api.png)
 
 ## Próximos passos
 
