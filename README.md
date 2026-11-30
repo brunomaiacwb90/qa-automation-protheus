@@ -25,6 +25,7 @@ Os testes são inspirados em processos de sistemas ERP, sem utilizar uma instala
 | QA-002 | Login com credenciais inválidas | Aprovado |
 | QA-003 | Consulta de pedido faturado via API (GET) | Aprovado |
 | QA-004 | Envio de dados para faturamento via API (POST) | Aprovado |
+| QA-005 | Consulta de pedido inexistente via API (GET 404) | Aprovado |
 
 ## Como executar os testes
 
