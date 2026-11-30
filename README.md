@@ -53,6 +53,23 @@ npx playwright show-report
 ![QA-003 - Consulta de pedido faturado via API](tests/playwright/evidencias/QA-003-consulta-api.png)
 ![QA-004 - Envio de dados para faturamento via API](tests/playwright/evidencias/QA-004-faturamento-api.png)
 
+## 🧪 Testes Automatizados de API (Postman)
+
+Suíte de validação funcional e de contrato para os endpoints do módulo de Faturamento do ERP Protheus, estruturada na collection [`ERP Protheus - API Faturamento.postman_collection.json`](./erp-simulado/postman/ERP%20Protheus%20-%20API%20Faturamento.postman_collection.json).
+
+### Cenários Cobertos
+
+| ID | Cenário | Método | Endpoint | Status Esperado | Validações (Scripts) |
+| :--- | :--- | :---: | :--- | :---: | :--- |
+| **QA-003** | Consulta de Pedido Faturado | `GET` | `/posts/1` | `200 OK` | Status HTTP 200 e integridade do ID do pedido retornado |
+| **QA-004** | Envio de Faturamento (Ordem de Venda) | `POST` | `/posts` | `201 Created` | Status HTTP 201 e confirmação dos dados da Ordem de Venda (`PV-004512`, `Cliente`, `TES`) |
+| **QA-005** | Consulta de Pedido Inexistente (Negativo) | `GET` | `/posts/99999` | `404 Not Found` | Tratamento de erro HTTP 404 para registro não encontrado |
+
+### Como Executar
+1. Importe o arquivo `.json` localizado em `erp-simulado/postman/` no **Postman**.
+2. Selecione o ambiente **Ambiente Homologacao**.
+3. Execute a suíte completa via **Collection Runner** (5/5 asserções aprovadas).
+
 ## Próximos passos
 
 - Ampliar os cenários de autenticação
