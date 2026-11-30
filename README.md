@@ -1,6 +1,6 @@
 
 # QA Automation Protheus
-
+[![Testes Automatizados - Playwright](https://github.com/brunomaiacwb90/qa-automation-protheus/actions/workflows/playwright.yml/badge.svg)](https://github.com/brunomaiacwb90/qa-automation-protheus/actions/workflows/playwright.yml)
 Portfólio de automação de testes de ERP com Playwright e TypeScript, utilizando cenários inspirados no TOTVS Protheus.
 
 ## Sobre o projeto
